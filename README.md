@@ -237,6 +237,7 @@ canvas{display:block;width:100%;height:auto;background:#fff;border-radius:12px;c
 
 ## OUTPUT
 
+<img width="1788" height="968" alt="image" src="https://github.com/user-attachments/assets/46fcd405-8e78-45f5-a452-3939e3aa466b" />
 
 
 ## RESULT
