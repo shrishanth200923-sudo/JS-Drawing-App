@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawing Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>Drawing Studio</h1>
+
+  <section class="toolbar">
+    <div class="group">
+      <span class="label">Tools</span>
+      <button class="tool active" data-tool="pen">Pen</button>
+      <button class="tool" data-tool="line">Line</button>
+      <button class="tool" data-tool="rect">Rectangle</button>
+      <button class="tool" data-tool="circle">Circle</button>
+      <button class="tool" data-tool="eraser">Erase</button>
+    </div>
+
+    <div class="group">
+      <span class="label">Colour</span>
+      <input type="color" id="color" value="#e63946" title="Pick a colour">
+      <button class="swatch" data-color="#e63946" style="background:#e63946"></button>
+      <button class="swatch" data-color="#ff9f1c" style="background:#ff9f1c"></button>
+      <button class="swatch" data-color="#2ec4b6" style="background:#2ec4b6"></button>
+      <button class="swatch" data-color="#3a86ff" style="background:#3a86ff"></button>
+      <button class="swatch" data-color="#111111" style="background:#111111"></button>
+    </div>
+
+    <div class="group">
+      <span class="label">Line width</span>
+      <input type="range" id="width" min="1" max="40" value="4">
+      <span id="widthValue" class="value">4</span>
+    </div>
+
+    <div class="group">
+      <label class="check"><input type="checkbox" id="fill"> Fill shapes</label>
+      <button id="undo" class="action">Undo</button>
+      <button id="clear" class="action danger">Clear Canvas</button>
+      <button id="save" class="action ok">Save PNG</button>
+    </div>
+  </section>
+
+  <canvas id="board" width="1000" height="560"></canvas>
+  <p class="footer">Designed by <b>Shrishanth S</b></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
